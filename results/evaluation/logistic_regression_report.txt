@@ -1,0 +1,8 @@
+                precision    recall  f1-score   support
+
+        Normal       0.97      0.95      0.96    114044
+Dolandırıcılık       0.17      0.26      0.20      4064
+
+      accuracy                           0.93    118108
+     macro avg       0.57      0.60      0.58    118108
+  weighted avg       0.95      0.93      0.94    118108

@@ -1,0 +1,21 @@
+{
+    "selected_model": "xgboost",
+    "test_transactions": 118108,
+    "fraud_rate": 0.034409184813899145,
+    "baseline_ap": 0.034409184813899145,
+    "selected_model_metrics": {
+        "Model": "xgboost",
+        "Threshold": 0.8333527445793152,
+        "Accuracy": 0.9650574050868697,
+        "Precision": 0.49123295296409686,
+        "Recall": 0.4343011811023622,
+        "F1": 0.46101606373253234,
+        "ROC_AUC": 0.8859490544573623,
+        "PR_AUC_AP": 0.4626499878378666,
+        "TN": 112216,
+        "FP": 1828,
+        "FN": 2299,
+        "TP": 1765
+    },
+    "success_criterion_met": true
+}

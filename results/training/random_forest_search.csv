@@ -1,0 +1,3 @@
+Parameters,PR_AUC_Mean,PR_AUC_Std
+"{""max_depth"": 12, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.4604594009087429,0.04498200521558177
+"{""max_depth"": 20, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.4514866508912625,0.04779721797333842
