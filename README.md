@@ -183,3 +183,11 @@ Bu sonuçlar mevcut otomatik testlerin tamamının başarılı olduğunu göster
 - [ReportLab](https://docs.reportlab.com/)
 - [Pytest](https://docs.pytest.org/)
 - Lundberg, S. M. ve Lee, S.-I. (2017). [A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874).
+
+## 🎥 Proje Sunum Videosu
+
+[YouTube - FraudGuardAI Proje Sunumu](https://youtu.be/WeR3hyqNYDo)
+
+## 📊 PowerPoint Sunumu
+
+[FraudGuardAI - FET445 Final Sunumu](./FraudGuardAI_FET445_Sunum.pptx)
